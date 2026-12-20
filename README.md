@@ -1,7 +1,7 @@
 
 <!-- Header -->
 <h2 align="left">
-  ᎷᏋᎧᏇ
+  
 </h2>
 
 <!-- Side-by-Side Layout (Image Left, Info Right) -->
