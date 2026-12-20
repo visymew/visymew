@@ -1,7 +1,7 @@
 
 <!-- Header -->
 <h2 align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=15&duration=1&pause=99999&color=FFB347&center=false&vCenter=true&width=310&height=24&lines=local+cute+cat+burglar+%E2%8A%B9+INTP-A" alt="local cute cat burglar ⊹ INTP-A" />
+<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=14&duration=1&pause=99999&color=FFB347&center=false&vCenter=true&width=130&height=22&lines=cat+burglar+%E2%8A%B9" alt="cat burglar ⊹" />
 </h2>
 
 <!-- Side-by-Side Layout (Image Left, Info Right) -->
