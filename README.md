@@ -22,11 +22,11 @@
       <a href="https://visityon.carrd.co/">
         <img src="https://img.shields.io/badge/carrd-F28C28?style=flat-square" alt="carrd" />
       </a>
-      &nbsp;⎯&nbsp;
+        &nbsp;•&nbsp;
       <a href="https://mewvistyon.atabook.org/">
         <img src="https://img.shields.io/badge/atabook-FFB347?style=flat-square" alt="atabook" />
         </a>
-      &nbsp;⎯&nbsp;
+      &nbsp;•&nbsp;
      <a href="https://colormytree.me/2026/01MA964FA1XWV97V2D3BDQ5BBY">
         <img src="https://img.shields.io/badge/sign-tree-A8D5BA?style=flat-square&labelColor=FFF3E0" alt="tree" />
         </a>
