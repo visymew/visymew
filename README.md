@@ -3,7 +3,7 @@
 <h2 align="left">
   
 </h2>
-<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=700&size=20&duration=1&pause=99999&color=c9d1d9&center=false&vCenter=true&width=48&height=28&lines=me!" alt="me!" /><img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=700&size=20&duration=1&pause=99999&color=F28C28&center=false&vCenter=true&width=105&height=28&lines=visyami" alt="visyami" />
+
 <!-- Side-by-Side Layout (Image Left, Info Right) -->
 <table>
   <tr>
@@ -12,7 +12,7 @@
     </td>
     <td valign="top">
       <br>
-<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=700&size=13&duration=1&pause=99999&color=F28C28&center=false&vCenter=true&width=64&height=20&lines=status:" alt="status: " />&nbsp;<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=500&size=13&duration=1&pause=99999&color=c9d1d9&center=false&vCenter=true&width=365&height=20&lines=currently+working+on+new+designs+%E2%8A%B9+dni+if+rude" alt="currently working on new designs ⊹ dni if rude" />
+<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=700&size=20&duration=1&pause=99999&color=c9d1d9&center=false&vCenter=true&width=48&height=28&lines=me!" alt="me!" /><img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=700&size=20&duration=1&pause=99999&color=F28C28&center=false&vCenter=true&width=105&height=28&lines=visyami" alt="visyami" />
       <br>
 <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=500&size=13&duration=1&pause=99999&color=FFFFFF&center=false&vCenter=true&width=265&height=22&lines=16+%E2%80%94+any+pronouns+%E2%80%94+UTC%2B9" alt="16 — any pronouns — UTC+9" />
       <blockquote>
