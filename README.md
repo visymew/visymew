@@ -12,7 +12,7 @@
     </td>
     <td valign="top">
       <br>
-<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=700&size=20&duration=1&pause=99999&color=c9d1d9&center=false&vCenter=true&width=48&height=28&lines=me!" alt="me!" /><img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=700&size=20&duration=1&pause=99999&color=F28C28&center=false&vCenter=true&width=105&height=28&lines=visyami" alt="visyami" />
+<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=700&size=20&duration=1&pause=99999&color=58A6FF&center=false&vCenter=true&width=48&height=28&lines=me!" alt="me!" /><img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=700&size=20&duration=1&pause=99999&color=F28C28&center=false&vCenter=true&width=105&height=28&lines=visyami" alt="visyami" />
       <br>
 <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=500&size=13&duration=1&pause=99999&color=FFFFFF&center=false&vCenter=true&width=265&height=22&lines=16+%E2%80%94+any+pronouns+%E2%80%94+UTC%2B9" alt="16 — any pronouns — UTC+9" />
       <blockquote>
