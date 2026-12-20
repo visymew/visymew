@@ -1,1 +1,43 @@
-<img width="734" height="415" alt="image" src="https://github.com/user-attachments/assets/5e93f022-8af0-4e26-89d4-23204012188f" />
+
+
+<!-- Header -->
+<h2 align="left">
+  ᎷᏋᎧᏇ
+</h2>
+
+<!-- Side-by-Side Layout (Image Left, Info Right) -->
+<table>
+  <tr>
+    <td width="240" align="center">
+      <img width="481" height="512" alt="image-Photoroom (2)" src="https://github.com/user-attachments/assets/80fcbc07-ef6d-4690-a3fb-8e4cb11ccbaa" />
+    </td>
+    <td valign="top">
+      <br>
+      <img src="https://img.shields.io/badge/me!-visyami-F28C28?style=flat-square&labelColor=2b2d31" alt="me!: visyami" /><br>
+      <sub>𝟨𝗍𝖾𝖾𝗇 &nbsp;•&nbsp; 𝖺𝗇𝗒 𝗉𝗋𝗈𝗇𝗈𝗎𝗇𝗌 &nbsp;•&nbsp; 𝖴𝖳𝖢+𝟫</sub>
+      <br><br>
+      <blockquote>
+        <i>"𝑊ℎ𝑎𝑡 𝑔𝑜𝑜𝑑 𝑖𝑠 𝑜𝑤𝑛𝑖𝑛𝑔 𝑡ℎ𝑒 𝑤𝑜𝑟𝑙𝑑'𝑠 𝑤𝑒𝑎𝑙𝑡ℎ 𝑤𝑖𝑡ℎ𝑜𝑢𝑡 𝑓𝑟𝑖𝑒𝑛𝑑𝑠 𝑡𝑜 𝑠ℎ𝑎𝑟𝑒 𝑖𝑡?"</i>
+      </blockquote>
+      <br>
+      <a href="https://visityon.carrd.co/">
+        <img src="https://img.shields.io/badge/carrd-F28C28?style=flat-square" alt="carrd" />
+      </a>
+      &nbsp;⎯&nbsp;
+      <a href="https://mewvistyon.atabook.org/">
+        <img src="https://img.shields.io/badge/atabook-FFB347?style=flat-square" alt="atabook" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+<!-- Mini Note / Status Bar -->
+<p align="left">
+  <img src="https://img.shields.io/badge/status-F28C28?style=flat-square" alt="status" />
+  &nbsp; 𝖼𝗎𝗋𝗋𝖾𝗇𝗍𝗅𝗒 𝗐𝗈𝗋𝗄𝗂𝗇𝗀 𝗈𝗇 𝗇𝖾𝗐 𝖽𝖾𝗌𝗂𝗀𝗇𝗌 &nbsp;⊹&nbsp; 𝖽𝗇𝗂 𝗂𝖿 𝗋𝗎𝖽𝖾
+</p>
+
+<!-- Bottom Shoutout / Friends (optional) -->
+<sub>𝗆𝖺𝖽𝖾 𝖻𝗒 <a href="https://github.com/yourusername">@𝗏𝗂𝗌𝗒𝖺𝗆𝗂</a> &nbsp;•&nbsp; 𝗍𝗁𝖺𝗇𝗄𝗌 𝖿𝗈𝗋 𝗏𝗂𝗌𝗂𝗍𝗂𝗇𝗀</sub>
