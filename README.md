@@ -12,7 +12,8 @@
     </td>
     <td valign="top">
       <br>
-      <img src="https://img.shields.io/badge/me!-visyami-F28C28?style=flat-square&labelColor=2b2d31" alt="me!: visyami" /><br>
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=1&pause=99999&color=F28C28&center=false&vCenter=true&width=165&height=28&lines=me!+visyami" alt="me!: visyami" />
+      <br>
       <sub>𝟨𝗍𝖾𝖾𝗇 &nbsp;•&nbsp; 𝖺𝗇𝗒 𝗉𝗋𝗈𝗇𝗈𝗎𝗇𝗌 &nbsp;•&nbsp; 𝖴𝖳𝖢+𝟫</sub>
       <br><br>
       <blockquote>
