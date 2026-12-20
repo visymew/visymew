@@ -26,9 +26,9 @@
 <a href="https://mewvistyon.atabook.org/">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=14&duration=1&pause=99999&color=FFB347&center=false&vCenter=true&width=72&height=20&lines=atabook" alt="atabook" />
 </a>
-&nbsp;•&nbsp;
+&nbsp•&nbsp;
 <a href="https://colormytree.me/2026/01MA964FA1XWV97V2D3BDQ5BBY">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=14&duration=1&pause=99999&color=A8D5BA&center=false&vCenter=true&width=85&height=20&lines=sign+tree" alt="sign tree" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=14&duration=1&pause=99999&color=A8D5BA&center=false&vCenter=true&width=85&height=20&lines=sign+tree" alt="my tree" />
 </a>
         </a>
     </td>
