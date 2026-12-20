@@ -12,7 +12,7 @@
     </td>
     <td valign="top">
       <br>
-      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=1&pause=99999&color=F28C28&center=false&vCenter=true&width=165&height=28&lines=me!+visyami" alt="me!: visyami" />
+<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=700&size=20&duration=1&pause=99999&color=c9d1d9&center=false&vCenter=true&width=48&height=28&lines=me!" alt="me!" /><img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=700&size=20&duration=1&pause=99999&color=F28C28&center=false&vCenter=true&width=105&height=28&lines=visyami" alt="visyami" />
       <br>
       <sub>𝟨𝗍𝖾𝖾𝗇 &nbsp;•&nbsp; 𝖺𝗇𝗒 𝗉𝗋𝗈𝗇𝗈𝗎𝗇𝗌 &nbsp;•&nbsp; 𝖴𝖳𝖢+𝟫</sub>
       <br><br>
