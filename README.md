@@ -1,4 +1,3 @@
-<sub>𝗆𝖺𝖽𝖾 𝖻𝗒 <a href="https://github.com/visymew">@𝗏𝗂𝗌𝗒𝖺𝗆𝗂</a> &nbsp;•&nbsp; 𝗍𝗁𝖺𝗇𝗄𝗌 𝖿𝗈𝗋 𝗏𝗂𝗌𝗂𝗍𝗂𝗇𝗀</sub>
 
 <!-- Header -->
 <h2 align="left">
@@ -40,4 +39,4 @@
 </p>
 
 <!-- Bottom Shoutout / Friends (optional) -->
-<sub>𝗆𝖺𝖽𝖾 𝖻𝗒 <a href="https://github.com/yourusername">@𝗏𝗂𝗌𝗒𝖺𝗆𝗂</a> &nbsp;•&nbsp; 𝗍𝗁𝖺𝗇𝗄𝗌 𝖿𝗈𝗋 𝗏𝗂𝗌𝗂𝗍𝗂𝗇𝗀</sub>
+<sub>𝗆𝖺𝖽𝖾 𝖻𝗒 <a href="https://github.com/visymew">@𝗏𝗂𝗌𝗒mew</a> &nbsp;•&nbsp; 𝗍𝗁𝖺𝗇𝗄𝗌 𝖿𝗈𝗋 𝗏𝗂𝗌𝗂𝗍𝗂𝗇𝗀</sub>
