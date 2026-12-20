@@ -33,7 +33,7 @@
 
 <!-- Mini Note / Status Bar -->
 <p align="left">
-<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=700&size=13&duration=1&pause=99999&color=F28C28&center=false&vCenter=true&width=56&height=20&lines=status" alt="status" />&nbsp;<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=500&size=13&duration=1&pause=99999&color=c9d1d9&center=false&vCenter=true&width=365&height=20&lines=currently+working+on+new+designs+%E2%8A%B9+dni+if+rude" alt="currently working on new designs ⊹ dni if rude" />
+<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=700&size=13&duration=1&pause=99999&color=F28C28&center=false&vCenter=true&width=56&height=20&lines=status" alt="status:" />&nbsp;<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=500&size=13&duration=1&pause=99999&color=c9d1d9&center=false&vCenter=true&width=365&height=20&lines=currently+working+on+new+designs+%E2%8A%B9+dni+if+rude" alt="currently working on new designs ⊹ dni if rude" />
   &nbsp;<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=500&size=13&duration=1&pause=99999&color=c9d1d9&center=false&vCenter=true&width=365&height=20&lines=currently+working+on+new+designs+%E2%8A%B9+dni+if+rude" alt="currently working on new designs ⊹ dni if rude" />
 </p>
 
