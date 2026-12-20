@@ -28,7 +28,7 @@
         </a>
       &nbsp;⎯&nbsp;
       <a href="https://colormytree.me/2026/01MA964FA1XWV97V2D3BDQ5BBY">
-        <img src="https://img.shields.io/badge/🎄-tree-2E7D32?style=flat-square&labelColor=C62828" alt="tree" />
+        <img src="https://img.shields.io/badge/🎄-tree-B8E0C2?style=flat-square&labelColor=FFF3E0 alt="tree" />
       </a>
     </td>
   </tr>
