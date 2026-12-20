@@ -33,11 +33,14 @@
 
 <!-- Mini Note / Status Bar -->
 <p align="left">
-<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=700&size=13&duration=1&pause=99999&color=F28C28&center=false&vCenter=true&width=56&height=20&lines=status" alt="status: " />&nbsp;<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=500&size=13&duration=1&pause=99999&color=c9d1d9&center=false&vCenter=true&width=365&height=20&lines=currently+working+on+new+designs+%E2%8A%B9+dni+if+rude" alt="currently working on new designs ⊹ dni if rude" />
+<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=700&size=13&duration=1&pause=99999&color=F28C28&center=false&vCenter=true&width=72&height=20&lines=status::" alt="status:: " />&nbsp;<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=500&size=13&duration=1&pause=99999&color=c9d1d9&center=false&vCenter=true&width=365&height=20&lines=currently+working+on+new+designs+%E2%8A%B9+dni+if+rude" alt="currently working on new designs ⊹ dni if rude" 
   &nbsp;<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=500&size=13&duration=1&pause=99999&color=c9d1d9&center=false&vCenter=true&width=365&height=20&lines=currently+working+on+new+designs+%E2%8A%B9+dni+if+rude" alt="currently working on new designs ⊹ dni if rude" />
 </p>
 
 <!-- Bottom Shoutout / Friends (optional) -->
 <p align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=500&size=11&duration=1&pause=99999&color=8b949e&center=false&vCenter=true&width=52&height=18&lines=made+by" alt="made by" /><a href="https://github.com/visymew"><img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=11&duration=1&pause=99999&color=c9d1d9&center=false&vCenter=true&width=64&height=18&lines=@visymew" alt="@visymew" /></a><img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=500&size=11&duration=1&pause=99999&color=8b949e&center=false&vCenter=true&width=135&height=18&lines=+%E2%80%A2+thanks+for+visiting" alt=" • thanks for visiting" />
+  <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=500&size=11&duration=1&pause=99999&color=8b949e&center=false&vCenter=true&width=52&height=18&lines=made+by" alt="made by" />
+  <a href="https://github.com/visymew"><img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=11&duration=1&pause=99999&color=c9d1d9&center=false&vCenter=true&width=64&height=18&lines=@visymew" alt="@visymew" />
+  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=500&size=11&duration=1&pause=99999&color=8b949e&center=false&vCenter=true&width=135&height=18&lines=+%E2%80%A2+thanks+for+visiting" alt=" • thanks for visiting" />
 </p>
