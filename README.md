@@ -19,16 +19,17 @@
         <i>"𝑊ℎ𝑎𝑡 𝑔𝑜𝑜𝑑 𝑖𝑠 𝑜𝑤𝑛𝑖𝑛𝑔 𝑡ℎ𝑒 𝑤𝑜𝑟𝑙𝑑'𝑠 𝑤𝑒𝑎𝑙𝑡ℎ 𝑤𝑖𝑡ℎ𝑜𝑢𝑡 𝑓𝑟𝑖𝑒𝑛𝑑𝑠 𝑡𝑜 𝑠ℎ𝑎𝑟𝑒 𝑖𝑡?"</i>
       </blockquote>
       <br>
-      <a href="https://visityon.carrd.co/">
-        <img src="https://img.shields.io/badge/carrd-F28C28?style=flat-square" alt="carrd" />
-      </a>
-        &nbsp;•&nbsp;
-      <a href="https://mewvistyon.atabook.org/">
-        <img src="https://img.shields.io/badge/atabook-FFB347?style=flat-square" alt="atabook" />
-        </a>
-      &nbsp;•&nbsp;
-     <a href="https://colormytree.me/2026/01MA964FA1XWV97V2D3BDQ5BBY">
-        <img src="https://img.shields.io/badge/sign-tree-A8D5BA?style=flat-square&labelColor=FFF3E0" alt="tree" />
+<a href="https://visityon.carrd.co/">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=14&duration=1&pause=99999&color=F28C28&center=false&vCenter=true&width=58&height=20&lines=carrd" alt="carrd" />
+</a>
+&nbsp;•&nbsp;
+<a href="https://mewvistyon.atabook.org/">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=14&duration=1&pause=99999&color=FFB347&center=false&vCenter=true&width=72&height=20&lines=atabook" alt="atabook" />
+</a>
+&nbsp;•&nbsp;
+<a href="https://colormytree.me/2026/01MA964FA1XWV97V2D3BDQ5BBY">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=14&duration=1&pause=99999&color=A8D5BA&center=false&vCenter=true&width=85&height=20&lines=sign+tree" alt="sign tree" />
+</a>
         </a>
     </td>
   </tr>
