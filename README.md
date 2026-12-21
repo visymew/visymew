@@ -19,7 +19,7 @@
         <i>"𝑊ℎ𝑎𝑡 𝑔𝑜𝑜𝑑 𝑖𝑠 𝑜𝑤𝑛𝑖𝑛𝑔 𝑡ℎ𝑒 𝑤𝑜𝑟𝑙𝑑'𝑠 𝑤𝑒𝑎𝑙𝑡ℎ 𝑤𝑖𝑡ℎ𝑜𝑢𝑡 𝑓𝑟𝑖𝑒𝑛𝑑𝑠 𝑡𝑜 𝑠ℎ𝑎𝑟𝑒 𝑖𝑡?"</i>
       </blockquote>
    <br>
-<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=13&duration=1&pause=99999&color=c9d1d9&center=false&vCenter=true&width=90&height=20&lines=links+here!" alt="links here!" /><br>
+<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=13&duration=1&pause=99999&color=c9d1d9&center=false&vCenter=true&width=112&height=20&lines=links+here!+%E2%86%93" alt="links here! ↓" /><br>
 <a href="https://visityon.carrd.co/"><u><img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=14&duration=1&pause=99999&color=F28C28&center=false&vCenter=true&width=58&height=20&lines=carrd" alt="carrd" /></u></a><img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=14&duration=1&pause=99999&color=79C0FF&center=false&vCenter=true&width=20&height=20&lines=%E2%80%A2" alt="•" /><a href="https://mewvistyon.atabook.org/"><u><img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=14&duration=1&pause=99999&color=FFB347&center=false&vCenter=true&width=72&height=20&lines=atabook" alt="atabook" /></u></a><img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=14&duration=1&pause=99999&color=79C0FF&center=false&vCenter=true&width=20&height=20&lines=%E2%80%A2" /><a href="https://colormytree.me/2026/01MA964FA1XWV97V2D3BDQ5BBY"><u><img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=14&duration=1&pause=99999&color=A8D5BA&center=false&vCenter=true&width=85&height=20&lines=sign+tree" alt="sign tree" /></u></a>
     </td>
   </tr>
