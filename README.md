@@ -41,7 +41,7 @@
 <div align="center">
   <details>
     <summary><sub><font color="#F28C28"><b>kittys</b></font> <font color="#c9d1d9">(request to be on here by whsp or ata)</font></sub></summary>
-<sub><a href="https://github.com/USERNAME">kenneth</a></sub><br>
+<sub>@kennethwhen</sub><br>
   <sub><a href="https://mewvistyon.atabook.org/">request to be on here</a></sub>
 </details>
 </div>
