@@ -40,7 +40,7 @@
 <p align="left"><img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=500&size=11&duration=1&pause=99999&color=8b949e&center=false&vCenter=true&width=52&height=18&lines=made+by" alt="made by" /><a href="https://github.com/visymew"><img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=11&duration=1&pause=99999&color=79C0FF&center=false&vCenter=true&width=64&height=18&lines=@visymew" alt="@visymew" /></a><img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=500&size=11&duration=1&pause=99999&color=8b949e&center=false&vCenter=true&width=135&height=18&lines=+%E2%80%A2+thanks+for+visiting" alt=" • thanks for visiting" /></p>
 <div align="center">
   <details>
-    <summary><sub><font color="#F28C28"><b>moggers</b></font> <font color="#c9d1d9">(yeahh.. i need friends..)</font></sub></summary>
-    <sub><a href="https://mewvistyon.atabook.org/">request to be on here</a></sub>
+    <summary><sub><font color="#F28C28"><b>friends</b></font> <font color="#c9d1d9">(yeahh.. i need friends..)</font></sub></summary>
+    <sub>♪⠀haui! c+h enc &amp; int · offtab · sleeping = afk ok?! · <a href="https://mewvistyon.atabook.org/">request to be on here</a></sub>
   </details>
 </div>
