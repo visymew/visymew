@@ -46,8 +46,8 @@
     <br />
     <blockquote>
       <p align="center">
-        <a href="https://github.com/c-p3usion">@c-p3usion</a> is my siasmese cat"<br />
-        <a href="https://github.com/dososan">@dososan</a> is my turkish angora cat"
+        <a href="https://github.com/c-p3usion">@c-p3usion</a> is my siasmese cat<br />
+        <a href="https://github.com/dososan">@dososan</a> is my turkish angora cat
       </p>
     </blockquote>
   </details>
