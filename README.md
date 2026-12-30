@@ -46,8 +46,9 @@
     <br />
     <blockquote>
       <p align="center">
-        <a href="https://github.com/c-p3usion">@c-p3usion</a> is my siasmese cat (very obese :( ily)<br />
-        <a href="https://github.com/dososan">@dososan</a> is my turkish angora cat
+       <a href="https://github.com/c-p3usion">@c-p3usion</a> is my siamese cat (very obese :( ily)<br />
+        <a href="https://github.com/dososan">@dososan</a> is my turkish angora cat<br />
+        <a href="https://github.com/f1refist">@f1refist</a> is my british shorthair cat
       </p>
     </blockquote>
   </details>
